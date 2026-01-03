@@ -22,7 +22,7 @@ while True:
     elif pilihan == "5":
         utils.segitiga_sama_kaki()
     elif pilihan == "6":
-        print("Program selesai. Terima kasih 🙏")
+        print("Program selesai. Terima kasih")
         break
     else:
         print("Pilihan tidak valid!")
